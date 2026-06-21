@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.next/
+out/
+dist/
+build/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Coverage reports
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+
+# Build artifacts
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+
+# DVC
+.dvc/cache/
+
+# Datasets and generated artifacts
+datasets/raw/*
+datasets/processed/*
+datasets/external/*
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+!datasets/external/.gitkeep
+artifacts/
+models/
